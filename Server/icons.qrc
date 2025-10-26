@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/available.png</file>
+        <file>icon/away.png</file>
+        <file>icon/busy.png</file>
+    </qresource>
+</RCC>
